@@ -1,0 +1,9 @@
+=== Total Records in Dataset ===
+12
+=== Overdue Items Ranked by Category ===
+      3 EQUIPMENT
+      2 JOURNAL
+      2 BOOK
+=== Top 2 Most Overdue Categories ===
+      3 EQUIPMENT
+      2 JOURNAL
